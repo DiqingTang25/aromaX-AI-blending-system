@@ -1,0 +1,67 @@
+# ===================Python相关====================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+pip-log.txt
+pip-delete-this-directory.txt
+
+#Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# ===================项目数据文件======================
+#知识库备份（不版本控制）
+data/knowledge_base/backups/
+#原始数据文件（大文件）
+*.csv
+*.xlsx
+*.xls
+#数据库文件
+*.db
+*.sqlite
+*.sqlite3
+
+# ==================输出结果========================
+results/           # 分析结果输出
+charts/            # 生成的图表
+reports/           # 报告文件
+
+# =================日志和临时文件======================
+*.log
+logs/
+tmp/
+temp/
+.cache/
+
+# ================ 系统文件 ======================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ================ IDE和编辑器 =====================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# =============== 操作系统 =======================
+# Windows
+ehthumbs.db
+[Tt]humbs.db
+
+#macOS
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+
+# Linux
+*~
